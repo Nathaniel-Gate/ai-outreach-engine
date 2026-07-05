@@ -1,0 +1,57 @@
+# Demo campaign — entirely fictional sender and offer.
+# Shows every configurable knob the pipeline reads.
+
+name: "Demo - Workflow Automation Advisory"
+
+sender:
+  name: "Alex Morgan"
+  role: "Partnerships Lead"
+  company: "Northstar Digital"
+  signoff: "Best"
+
+# What the sender is offering. The quality gate treats this text (plus the
+# research facts) as the only permitted source for numeric claims.
+value_prop: >-
+  We help operations-heavy teams automate the manual reporting and
+  lead-handling work that quietly eats their week, without adding headcount
+  or replacing the tools they already use.
+
+social_proof: >-
+  We currently work with a small group of B2B teams across logistics, SaaS
+  and analytics, and the response so far has been strong.
+
+call_to_action: >-
+  Would a short call in the next week or two be useful? Happy to work
+  around your diary.
+
+tone_rules:
+  - "Plain, direct British English"
+  - "State observations as direct knowledge, never as inference or pattern-matching"
+  - "No hype words, no exclamation marks, no em dashes"
+  - "Short sentences; one idea per sentence"
+  - "Never mention how the research was done"
+
+# Extends the built-in banned list (it can never shrink it).
+banned_phrases:
+  - "world-class"
+  - "unlock your potential"
+
+quality:
+  min_words: 60
+  max_words: 170
+  max_subject_length: 80
+
+# Follow-up cadence: which template fires at each step and after how many days.
+cadence:
+  - step: 1
+    template: first_touch
+    wait_days: 0
+  - step: 2
+    template: follow_up
+    wait_days: 5
+
+# Anthropic model used when ANTHROPIC_API_KEY is available.
+model: "claude-sonnet-5"
+
+# Resolved relative to this file's parent directories.
+prompts_dir: "prompts"

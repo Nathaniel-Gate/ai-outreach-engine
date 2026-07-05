@@ -1,0 +1,11 @@
+company,contact,email,step,subject,status,failed_checks,generator,draft_file
+Acme Analytics Ltd,Priya Raman,priya.raman@acme-analytics.example,1,A note for Acme Analytics Ltd,pass,,template-fallback,01-acme-analytics-ltd-priya-raman-step1.md
+Acme Analytics Ltd,Priya Raman,priya.raman@acme-analytics.example,2,Re: A note for Acme Analytics Ltd,pass,,template-fallback,01-acme-analytics-ltd-priya-raman-step2.md
+Bluewharf Logistics,Tom Berry,tom.berry@bluewharf-logistics.example,1,A note for Bluewharf Logistics,pass,,template-fallback,02-bluewharf-logistics-tom-berry-step1.md
+Bluewharf Logistics,Tom Berry,tom.berry@bluewharf-logistics.example,2,Re: A note for Bluewharf Logistics,pass,,template-fallback,02-bluewharf-logistics-tom-berry-step2.md
+Cobalt Peak Software,Dana Whitfield,dana.whitfield@cobaltpeak.example,1,Northstar Digital x Cobalt Peak Software: an introduction,pass,,template-fallback,03-cobalt-peak-software-dana-whitfield-step1.md
+Cobalt Peak Software,Dana Whitfield,dana.whitfield@cobaltpeak.example,2,Re: Northstar Digital x Cobalt Peak Software: an introduction,pass,,template-fallback,03-cobalt-peak-software-dana-whitfield-step2.md
+Greenloop Energy,Marcus Ade,marcus.ade@greenloop-energy.example,1,A note for Greenloop Energy,pass,,template-fallback,04-greenloop-energy-marcus-ade-step1.md
+Greenloop Energy,Marcus Ade,marcus.ade@greenloop-energy.example,2,Re: A note for Greenloop Energy,pass,,template-fallback,04-greenloop-energy-marcus-ade-step2.md
+Harbourlight Media,Sofia Keller,sofia.keller@harbourlight.example,1,Introduction from Northstar Digital,needs_review,references_research,template-fallback,05-harbourlight-media-sofia-keller-step1.md
+Harbourlight Media,Sofia Keller,sofia.keller@harbourlight.example,2,Re: Introduction from Northstar Digital,needs_review,references_research,template-fallback,05-harbourlight-media-sofia-keller-step2.md

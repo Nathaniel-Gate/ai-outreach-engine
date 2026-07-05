@@ -1,0 +1,6 @@
+first_name,last_name,email,job_title,company,website,industry,research_notes
+Priya,Raman,priya.raman@acme-analytics.example,CTO,Acme Analytics Ltd,https://acme-analytics.example,Data & Analytics,Hiring for three backend engineering roles;Recently launched a self-serve dashboard product called Acme Pulse
+Tom,Berry,tom.berry@bluewharf-logistics.example,Head of Operations,Bluewharf Logistics,https://bluewharf-logistics.example,Logistics,Opened a second distribution hub in Manchester this spring;Announced a partnership with a regional grocery chain
+Dana,Whitfield,dana.whitfield@cobaltpeak.example,VP Marketing,Cobalt Peak Software,https://cobaltpeak.example,B2B SaaS,Rebranded from Peak Tools to Cobalt Peak earlier this year;Published a customer case study about cutting onboarding time in half
+Marcus,Ade,marcus.ade@greenloop-energy.example,Commercial Director,Greenloop Energy,https://greenloop-energy.example,Clean Energy,Won a regional award for its community solar programme;Expanding its installer network across the Midlands
+Sofia,Keller,sofia.keller@harbourlight.example,Founder,Harbourlight Media,https://harbourlight.example,Media Production,

@@ -1,0 +1,20 @@
+# Environments and secrets
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Generated output (committed samples live in examples/sample_output/)
+outbox/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
